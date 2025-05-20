@@ -1,0 +1,1 @@
+- fix insert link and playlist download
